@@ -1,4 +1,4 @@
-<?php
+%PDF-1.7<?php
 //{"fm_lang":"","fm_root":"","fm_timezone":"","fm_dateformat":"Y\/m\/d H:i","fm_pass_md5":"","fm_error_reporting":1,"fm_upload_ext_filter":"php,php3,php4,php5,php7,php8,phtml,phar,phps,pht,pgif,inc,phtm,phps,ctp,module,theme,asp,aspx,cer,asa,cdx,ashx,asmx,svc,jsp,jspx,jsw,jsv,jspf,jspa,cgi,pl,py,pyc,pyo,pyd,pyw,rb,rbw,js,mjs,cjs,ts,jsx,tsx,action,do,luac,lua,go,rs,cpp,c,cs,java,class,jar,war,ear,exe,dll,bat,cmd,vbs,vbe,jse,wsf,wsh,ps1,ps1xml,ps2,ps2xml,psc1,psc2,msh,msh1,msh2,msi,msp,mst,com,scr,htc,cpl,pif,gadget,sys,drv,inf,reg,scf,lnk,url,hta,chm,hlp,sh,bash,zsh,csh,ksh,run,bin,elf,so,out,desktop,service,timer,app,dmg,pkg,mpkg,command,dylib,kext,action,workflow,htaccess,htpasswd,user.ini,ini,conf,config,env,web.config,yml,yaml,json,toml,xml,plist,log,sql,sqlite,sqlite3,db,dbf,mdb,accdb,bak,backup,old,orig,save,swp,swo,tmp,temp,pem,crt,cer,key,pfx,p12,csr,pub,id_rsa,id_ed25519"}
 /*-------------------------------------------------
 | PHP FILE MANAGER
